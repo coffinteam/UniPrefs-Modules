@@ -1,0 +1,11 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=CacheCDFS_OS39
+Title=CD filesystem
+Editor=SYS:Prefs/CacheCDFS
+Categories=AmigaOS 3.9
+Version=0.4
+Author=Renaud Schweingruber
+BasedOn=CacheCDFS 44.13
+Description=Opens the CacheCDFS editor: settings of the running CD file system handler and its mount file.
+OS=AmigaOS 3.9

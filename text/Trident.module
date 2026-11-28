@@ -1,0 +1,10 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=Trident
+Title=Poseidon
+Editor=SYS:Prefs/Trident
+Categories=System
+Version=0.3
+Author=Renaud Schweingruber
+BasedOn=Trident 4.5 (Chris Hodges)
+Description=Opens Trident: the Poseidon USB stack, its devices, classes and settings.

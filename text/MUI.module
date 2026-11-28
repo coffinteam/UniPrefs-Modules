@@ -1,0 +1,10 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=MUI
+Title=MUI
+Editor=SYS:Prefs/MUI
+Categories=Look & Feel
+Version=0.3
+Author=Renaud Schweingruber
+BasedOn=MUI 19.14, MUI 3.8 (Stefan Stuntz)
+Description=Opens the MUI preferences: the look of every MUI program.

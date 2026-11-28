@@ -1,0 +1,10 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=Picasso96Mode
+Title=Picasso96Modes
+Editor=SYS:Prefs/Picasso96Mode
+Categories=Display
+Version=0.3
+Author=Renaud Schweingruber
+BasedOn=Picasso96Mode 1.560 (T. Abt and A. Kneer)
+Description=Opens Picasso96Mode: the screen modes of the Picasso96 graphics boards.

@@ -1,0 +1,10 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=Wazp3D
+Title=Wazp3D
+Editor=SYS:Prefs/Wazp3D
+Categories=Display
+Version=0.3
+Author=Renaud Schweingruber
+BasedOn=Wazp3D Beta 57V prefs in Warp3D.library (Alain Thellier)
+Description=Opens the Wazp3D settings window: the options of the Wazp3D renderer behind Warp3D.
