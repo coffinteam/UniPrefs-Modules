@@ -2,9 +2,9 @@
  * asynergyc 1.3 (Renaud Schweingruber), installed as SYS:Prefs/Network/Synergy (1.1 until 24.11: its Save wrote
  * debug/autoconnect/hidepointer as 0 through amiga.lib's sprintf, fixed in 1.3; the file format of 1.3 adds
  * usekeymap, pointerpos and maclayout, set by hand or CLI only, kept as read, and priority 20 by default).
- * docs/synergy-spec-2026-11-24.md has the program's behaviour, from its sources (asynergyc-os3-src.zip 1.1:
- * the installed binary is byte-identical to the one in that source tree; Config.cpp rebuilt gives the same
- * Config.o byte for byte).
+ * docs/synergy-spec-2026-11-28.md has the program's behaviour, from the 1.3 sources (asynergyc-1.3-src.zip; the
+ * installed binary is byte-identical to the one of the 1.3 package; 1.3's Config.cpp compiled on the PC gives the
+ * same files as this reader and writer on 2000 random inputs).
  *
  * The reader and the writer below are asynergyc's own (Config.cpp: applyLine, loadFrom, saveTo, configSetOS,
  * configCheckPort), reused by the author's leave, rewritten in C.
