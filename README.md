@@ -14,8 +14,9 @@ other module. Both repositories can be changed in UniPrefs' Modules page.
 
 ## Sources
 
-- `<Name>/`: one folder per module, with its own `Makefile`: `make` builds `<Name>.module`, `make check` checks
-  it on the build machine. `make` at the top builds them all.
+- `<group>/<Name>/`: one folder per module, with its own `Makefile`, in one folder per operating system
+  (`AmigaOS3.0` ... `AmigaOS3.9`, `Other`): `make` builds `<Name>.module`, `make check` checks it on the build
+  machine. `make` at the top builds them all.
 - `common/`: headers several modules share. `text/`: the text modules (nothing to compile).
 
 The Makefiles use the SDK of the UniPrefs repository, cloned beside this one:
