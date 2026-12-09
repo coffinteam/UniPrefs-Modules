@@ -13,7 +13,7 @@
  * L9_V4418 (defined by Locale_OS39 before kit.h) selects what the 44.18 audit fixed
  * (docs/locale-os39-spec-2026-11-24.md): the country file errors and their texts, a refused country put
  * back, the zone text's width. The same code is in 44.16, so Locale_OS35 may define it too; it does not
- * yet, so that its module stays byte-identical.
+ * yet.
  */
 
 /* ---- Locale (locale.prefs, LCLE) ---------------------------------------- */
@@ -408,10 +408,15 @@ static Object *page_locale(Page *p)
     return g;
 }
 
+/* Save/Use: TZONE follows the zone when the user agrees (tzone.h) */
+#include "tzone.h"
+static int locale_before(Page *p) { return tz_bind ? tz_follow(tz_bind->val, p->saving) : 1; }
+
 #endif
 
 #define L9_MODULE_FIELDS \
     .title = "Locale", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 4001, .cat_save = 4002, .txt_load = "Load Locale Preferences", \
     .txt_save = "Save Locale Preferences", .file = "locale.prefs", .editor = "SYS:Prefs/Locale", \
     .chunks = locale_ch, .nchunks = SIZEOF(locale_ch), .keys = locale_keys, .nkeys = SIZEOF(locale_keys), \
-    .init = locale_init, .page = PAGE(page_locale), .wintitle = "Locale Preferences", .after = AFTER(locale_after)
+    .init = locale_init, .page = PAGE(page_locale), .wintitle = "Locale Preferences", .after = AFTER(locale_after), \
+    .before_write = BEFORE(locale_before)

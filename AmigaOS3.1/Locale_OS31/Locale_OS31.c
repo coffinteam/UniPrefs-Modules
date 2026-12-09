@@ -5,7 +5,7 @@
 #include "locale_os3x.h"
 
 static const Module mod = {
-    .name = "Locale_OS31", .version = "0.5",
+    .name = "Locale_OS31", .version = "0.6",
     L3_MODULE_FIELDS,
     .categories = AP_CATEGORY_OS31,      /* a base AmigaOS editor: that category only */
 };
@@ -14,4 +14,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1 Locale 39.1",
            "Preferred languages, country and time zone (locale.prefs), as the AmigaOS 3.1 Locale editor.",
            "AmigaOS 3.1")
-AP_MODULE(mod, Locale_OS31, "0.5 (28.11.2026)")
+AP_MODULE(mod, Locale_OS31, "0.6 (09.12.2026)")

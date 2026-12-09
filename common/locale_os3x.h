@@ -594,6 +594,10 @@ static Object *l3_page(Page *p)
     return g;
 }
 
+/* Save/Use: TZONE follows the zone when the user agrees (tzone.h) */
+#include "tzone.h"
+static int l3_before(Page *p) { return tz_follow(l3_west(), p->saving); }
+
 /* after the window is gone: forget the objects, free the map and the table, the class */
 static void l3_exit(void)
 {
@@ -614,4 +618,5 @@ static void l3_exit(void)
     .cat_load = 4001, .cat_save = 4002, .txt_load = "Load Locale Preferences", .txt_save = "Save Locale Preferences", \
     .editor = L3_EDITOR, .chunks = l3_chunks, .nchunks = SIZEOF(l3_chunks), \
     .keys = l3_keys, .nkeys = SIZEOF(l3_keys), .init = l3_init, \
-    .page = PAGE(l3_page), .wintitle = "Locale Preferences", .after = AFTER(l3_after), .exit = EXIT(l3_exit)
+    .page = PAGE(l3_page), .wintitle = "Locale Preferences", .after = AFTER(l3_after), .exit = EXIT(l3_exit), \
+    .before_write = BEFORE(l3_before)
