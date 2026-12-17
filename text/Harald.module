@@ -1,0 +1,10 @@
+; UniPrefs text module: opens an editor UniPrefs does not replace.
+; Hidden when the editor is not installed; delete this file to remove it.
+Name=Harald
+Title=Harald
+Editor=SYS:Prefs/Harald
+Categories=System
+Version=0.1
+Author=Renaud Schweingruber
+BasedOn=Harald 0.1 (Lukasz Winczura)
+Description=Opens Harald: the Bluetooth stack, its adapter and the devices near it or paired, to search, pair, connect and forget.
