@@ -12,7 +12,7 @@
 #include "font_os3x.h"
 
 static const Module mod = {
-    .name = "Font_OS314", .title = "Fonts", .version = "0.2",
+    .name = "Font_OS314", .title = "Fonts", .version = "0.3",
     FONT3_COMMON,
     .categories = AP_CATEGORY_OS314,     /* an editor of AmigaOS 3.1.4: that category only */
 };
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 Font 45.1",
            "The Workbench icon text, system default text and screen text fonts of AmigaOS 3.1.4 (font.prefs).",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, Font_OS314, "0.2 (25.11.2026)")
+AP_MODULE(mod, Font_OS314, "0.3 (27.12.2026)")

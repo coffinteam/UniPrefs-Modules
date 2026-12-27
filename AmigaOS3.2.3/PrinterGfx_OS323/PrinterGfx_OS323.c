@@ -10,7 +10,7 @@
 #include "printergfx_os3x.h"
 
 static const Module mod = {
-    .name = "PrinterGfx_OS323", .title = "Printer graphics", .version = "0.2",
+    .name = "PrinterGfx_OS323", .title = "Printer graphics", .version = "0.3",
     PRINTERGFX3_COMMON,
     .categories = AP_CATEGORY_OS323,     /* an editor of AmigaOS 3.2.3: that category only */
 };
@@ -19,4 +19,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 PrinterGfx 47.9",
            "Graphics printing settings of AmigaOS 3.2.3: dithering, scaling, shade, threshold, density, color correction and size limits (PrinterGfx.prefs).",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, PrinterGfx_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, PrinterGfx_OS323, "0.3 (27.12.2026)")

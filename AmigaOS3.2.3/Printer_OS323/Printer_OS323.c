@@ -9,7 +9,7 @@
 #include "printer_os3x.h"
 
 static const Module mod = {
-    .name = "Printer_OS323", .title = "Printer", .version = "0.2",
+    .name = "Printer_OS323", .title = "Printer", .version = "0.3",
     PRINTER3_COMMON,
     .after = AFTER(printer3_after),      /* the Printer Port frame from the values */
     .categories = AP_CATEGORY_OS323,     /* an editor of AmigaOS 3.2.3: that category only */
@@ -19,4 +19,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Printer 47.14",
            "Printer settings of AmigaOS 3.2.3: printer driver, port or output device and unit, paper type and format, pitch, spacing, quality, paper length and margins (Printer.prefs).",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Printer_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, Printer_OS323, "0.3 (27.12.2026)")

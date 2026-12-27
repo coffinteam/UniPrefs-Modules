@@ -284,7 +284,7 @@ static Object *sm314_page(Page *p)
 #endif /* AP_NO_GUI */
 
 static const Module mod = {
-    .name = "ScreenMode_OS314", .title = "Screenmode", .version = "0.3",
+    .name = "ScreenMode_OS314", .title = "Screenmode", .version = "0.4",
     SCREENMODE3_COMMON,
     .after_load = sm3x_after_load,             /* MF_AFTERLOAD: the reader's monitor fix-up (0x1578) */
     .categories = AP_CATEGORY_OS314,           /* an editor of AmigaOS 3.1.4: that category only */
@@ -294,4 +294,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 ScreenMode 45.7",
            "The Workbench screen's display mode, size, depth and autoscroll of AmigaOS 3.1.4 (ScreenMode.prefs), with its Test screen and test card.",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, ScreenMode_OS314, "0.3 (28.11.2026)")
+AP_MODULE(mod, ScreenMode_OS314, "0.4 (27.12.2026)")

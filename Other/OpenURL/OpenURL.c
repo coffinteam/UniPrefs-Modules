@@ -980,7 +980,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "OpenURL", .title = "OpenURL", .version = "0.4", .kind = MK_ACTION, .editor = "SYS:Prefs/Network/OpenURL",
+    .name = "OpenURL", .title = "OpenURL", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/Network/OpenURL",
     .categories = AP_CATEGORY_NETWORK,
     .page = PAGE(page), .wintitle = "OpenURL", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_ourl),
@@ -989,4 +989,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "OpenURL-Prefs 7.18 (openurl.library Open Source Team)",
         "openurl.library settings: the browsers, mailers and FTP clients URLs go to, and the options.")
-AP_MODULE(mod, OpenURL, "0.4 (25.11.2026)")
+AP_MODULE(mod, OpenURL, "0.5 (27.12.2026)")

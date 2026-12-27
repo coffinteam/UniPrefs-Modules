@@ -492,7 +492,7 @@ static void ps35_exit(void)
 #endif
 
 static const Module mod = {
-    .name = "PrinterPS_OS35", .title = "PostScript printer", .version = "0.3", .kind = MK_IFF,
+    .name = "PrinterPS_OS35", .title = "PostScript printer", .version = "0.4", .kind = MK_IFF,
     /* PSPD under 124 bytes: the count returned ends the parse as an IFF error (0x4216 -> 0xd4c); PRHD version 0
      * only (0xd30); e cleared on ENVARC and Save As, not ENV (0xedc); Save = ENVARC, then ENV if that worked
      * (0x41be); Use = ENV (0x41dc); Restore = the start-up copy (0x42f4): the host's defaults */
@@ -511,4 +511,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 PrinterPS 44.11",
            "Settings of the PostScript printer driver: paper, margins, fonts and graphics (printerps.prefs), as the AmigaOS 3.5 editor.",
            "AmigaOS 3.5")
-AP_MODULE(mod, PrinterPS_OS35, "0.3 (28.11.2026)")
+AP_MODULE(mod, PrinterPS_OS35, "0.4 (27.12.2026)")

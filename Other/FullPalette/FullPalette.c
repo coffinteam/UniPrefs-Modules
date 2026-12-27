@@ -844,7 +844,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "FullPalette", .title = "FullPalette", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/FullPalette",
+    .name = "FullPalette", .title = "FullPalette", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/FullPalette",
     .categories = AP_CATEGORY_LOOK,
     .catalog = "fullpalette.catalog", .cat_load = 41, .cat_save = 42,
     .txt_load = "Load Palette Preferences", .txt_save = "Save Palette Preferences",
@@ -855,4 +855,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "FullPalette 40.22 (Massimo Tantignone)",
         "The 256-colour Workbench palette set by C:FPPrefs at boot, the pens it locks and the backdrop remapping precision (fullpalette.prefs).")
-AP_MODULE(mod, FullPalette, "0.5 (28.11.2026)")
+AP_MODULE(mod, FullPalette, "0.6 (27.12.2026)")

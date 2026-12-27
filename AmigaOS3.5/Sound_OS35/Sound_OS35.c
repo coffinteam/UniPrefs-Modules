@@ -388,7 +388,7 @@ static Object *page_sound(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "Sound_OS35", .title = "Sound", .version = "0.3", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 19003, .cat_save = 19004, .txt_load = "Load Sound Preferences", .txt_save = "Save Sound Preferences", .file = "sound.prefs",
+    .name = "Sound_OS35", .title = "Sound", .version = "0.4", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 19003, .cat_save = 19004, .txt_load = "Load Sound Preferences", .txt_save = "Save Sound Preferences", .file = "sound.prefs",
     .editor = "SYS:Prefs/Sound",
     .chunks = sond_ch, .nchunks = SIZEOF(sond_ch),
     .keys = sond_keys, .nkeys = SIZEOF(sond_keys),
@@ -401,4 +401,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Sound 44.11",
            "What DisplayBeep() does: flash the screen and/or play a sound (sound.prefs), as AmigaOS 3.5's Sound editor.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Sound_OS35, "0.3 (28.11.2026)")
+AP_MODULE(mod, Sound_OS35, "0.4 (27.12.2026)")

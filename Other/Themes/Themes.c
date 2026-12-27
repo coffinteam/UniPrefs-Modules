@@ -244,7 +244,7 @@ static const char *write_none(Page *p, int archive)
 #endif
 
 static const Module mod = {
-    .name = "Themes", .title = "Themes", .version = "0.4", .kind = MK_ACTION,
+    .name = "Themes", .title = "Themes", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Themes",
     .categories = AP_CATEGORY_LOOK,
     .page = PAGE(page), .wintitle = "Amiga Theme Experience",
@@ -254,4 +254,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "ATE script 0.1 (Davide 'Turrican' Michelini)",
         "Amiga Theme Experience: installs a theme, backs up the current setup or restores it.")
-AP_MODULE(mod, Themes, "0.4 (25.11.2026)")
+AP_MODULE(mod, Themes, "0.5 (27.12.2026)")

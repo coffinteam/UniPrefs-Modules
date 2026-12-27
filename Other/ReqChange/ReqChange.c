@@ -726,7 +726,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "ReqChange", .title = "ReqChange", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/ReqChange",
+    .name = "ReqChange", .title = "ReqChange", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/ReqChange",
     .categories = AP_CATEGORY_LOOK, .mflags = MF_EXT, .xflags = XF_KEEP_EDITOR,   /* the Lists window */
     .page = PAGE(page), .wintitle = "ReqChange preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_rc),
@@ -735,4 +735,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "ReqChange 3.13 (Magnus Holmgren)",
         "Settings of reqchange.library (ENV:ReqChange/ReqChange.prefs): which system requesters it replaces and how. The Deny, Rexx and Except lists stay in the original editor.")
-AP_MODULE(mod, ReqChange, "0.5 (28.11.2026)")
+AP_MODULE(mod, ReqChange, "0.6 (27.12.2026)")

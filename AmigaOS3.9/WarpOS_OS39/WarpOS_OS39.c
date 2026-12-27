@@ -409,7 +409,7 @@ static void ex(void) { built = 0; pages = NULL; }
 #endif
 
 static const Module mod = {
-    .name = "WarpOS_OS39", .title = "WarpOS", .version = "0.7", .kind = MK_ACTION, .editor = EDITOR,
+    .name = "WarpOS_OS39", .title = "WarpOS", .version = "0.8", .kind = MK_ACTION, .editor = EDITOR,
     .categories = AP_CATEGORY_OS39, .mflags = MF_NOICON,
     .page = PAGE(page), .wintitle = "WarpOS Preferences", .exit = EXIT(ex),
     .write = WRITE(write_wp),
@@ -419,4 +419,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "WarpOS 45.3",
         "The variables of the WarpOS PowerPC kernel (ENV:powerpc/): debug level, crash and alert windows, memory protection and other options.",
            "AmigaOS 3.9")
-AP_MODULE(mod, WarpOS_OS39, "0.7 (28.11.2026)")
+AP_MODULE(mod, WarpOS_OS39, "0.8 (27.12.2026)")

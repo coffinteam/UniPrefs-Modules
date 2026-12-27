@@ -494,7 +494,7 @@ static void ps39_exit(void)
 #endif
 
 static const Module mod = {
-    .name = "PrinterPS_OS39", .title = "PostScript printer", .version = "0.8", .kind = MK_IFF,
+    .name = "PrinterPS_OS39", .title = "PostScript printer", .version = "0.9", .kind = MK_IFF,
     /* PSPD under 124 bytes: the count returned ends the parse as an IFF error (0x41a8 -> 0xd56); PRHD version 0
      * only (0xd3a); e cleared on ENVARC and Save As, not ENV (0xee6); Save = ENVARC, then ENV if that worked
      * (0x4150); Use = ENV (0x416e); Restore = the start-up copy (0x4286): the host's defaults */
@@ -513,4 +513,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.9 PrinterPS 44.14",
            "Settings of the PostScript printer driver: paper, margins, fonts and graphics (printerps.prefs), as the AmigaOS 3.9 editor.",
            "AmigaOS 3.9")
-AP_MODULE(mod, PrinterPS_OS39, "0.8 (28.11.2026)")
+AP_MODULE(mod, PrinterPS_OS39, "0.9 (27.12.2026)")

@@ -7,7 +7,7 @@
 #include "icontrol_os3x.h"
 
 static const Module mod = {
-    .name = "IControl_OS30", .title = "IControl", .version = "0.3", .kind = MK_IFF, .file = "icontrol.prefs",
+    .name = "IControl_OS30", .title = "IControl", .version = "0.4", .kind = MK_IFF, .file = "icontrol.prefs",
     .editor = "SYS:Prefs/IControl",
     .chunks = ic3_ch, .nchunks = SIZEOF(ic3_ch), .keys = ic3_keys, .nkeys = SIZEOF(ic3_keys),
     .init = ic3_init,
@@ -23,4 +23,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.0 IControl 39.3",
            "Intuition settings (icontrol.prefs): screen drag qualifiers, avoid flicker, preserve colors, screen menu snap, text gadget filter and mode promotion.",
            "AmigaOS 3.0")
-AP_MODULE(mod, IControl_OS30, "0.3 (28.11.2026)")
+AP_MODULE(mod, IControl_OS30, "0.4 (27.12.2026)")

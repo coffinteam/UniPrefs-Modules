@@ -51,7 +51,7 @@ static Object *page_hw(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "ApolloSpecific", .title = "Apollo specific", .version = "0.7", .kind = MK_ENV,
+    .name = "ApolloSpecific", .title = "Apollo specific", .version = "0.8", .kind = MK_ENV,
     .keys = hw_keys, .nkeys = SIZEOF(hw_keys),
     .categories = "System",
     .page = PAGE(page_hw), .wintitle = "Apollo specific",
@@ -60,4 +60,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "-",
         "Start-up settings of the Apollo boards read by S:Startup-Sequence: ApolloShield, IDE, mouse wheel; V4 scanlines and clock; V2 microSD. They take effect at the next boot.")
-AP_MODULE(mod, ApolloSpecific, "0.7 (25.11.2026)")
+AP_MODULE(mod, ApolloSpecific, "0.8 (27.12.2026)")

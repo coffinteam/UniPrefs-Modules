@@ -403,7 +403,7 @@ static void reaction_exit(void)
 AP_CHUNK_MIN(ra323_check, 0, -1)
 
 static const Module mod = {
-    .name = "ReAction_OS323", .title = "ReAction", .version = "0.2", .kind = MK_IFF,
+    .name = "ReAction_OS323", .title = "ReAction", .version = "0.3", .kind = MK_IFF,
     .cat_load = 22004, .cat_save = 22005, .txt_load = "Load Reaction Preferences", .txt_save = "Save Reaction Preferences",
     .file = "Reaction.prefs", .editor = "SYS:Prefs/ReAction",
     .mflags = MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER, .check_chunk = ra323_check,       /* SetProtection on every file (0x3d3c); PRHD unchecked (0x3c5a) */
@@ -417,4 +417,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 ReAction 47.17",
            "Look of ReAction gadgets on AmigaOS 3.2.3: refreshing, fonts, backdrop pattern, label place and colour, style and spacing (Reaction.prefs).",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, ReAction_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, ReAction_OS323, "0.3 (27.12.2026)")

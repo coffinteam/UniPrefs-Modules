@@ -8,7 +8,7 @@
 
 static const Module mod = {
     /* "ENV:Sys/input.prefs", "ENVARC:Sys/input.prefs" (C:0x360a, C:0x361e); requester titles 3002/3003 */
-    .name = "Input_OS35", .title = "Input", .version = "0.4", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .file = "input.prefs",
+    .name = "Input_OS35", .title = "Input", .version = "0.5", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .file = "input.prefs",
     .cat_load = 3002, .cat_save = 3003, .txt_load = "Load Input Preferences", .txt_save = "Save Input Preferences",
     .editor = "SYS:Prefs/Input",
     /* no flags: ENVARC then ENV, stop on failure (C:0x32fc); e cleared but on ENV: (C:0xdcc); PRHD version 0
@@ -25,4 +25,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Input 44.16",
            "Mouse speed and acceleration, double-click delay, key repeat delay and rate, and the keymap (input.prefs), as AmigaOS 3.5's Input editor.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Input_OS35, "0.4 (28.11.2026)")
+AP_MODULE(mod, Input_OS35, "0.5 (27.12.2026)")

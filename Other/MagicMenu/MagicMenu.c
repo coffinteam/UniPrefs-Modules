@@ -1296,7 +1296,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "MagicMenu", .title = "MagicMenu", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/MagicMenu",
+    .name = "MagicMenu", .title = "MagicMenu", .version = "0.7", .kind = MK_ACTION, .editor = "SYS:Prefs/MagicMenu",
     .categories = AP_CATEGORY_INPUT,
     .page = PAGE(page), .wintitle = "MagicMenu Prefs", .exit = EXIT(ex),
     .write = WRITE(write_mm),
@@ -1305,4 +1305,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "MagicMenuPrefs 3.1 (Jan Zahurancik / AmiKit)",
         "Settings of the MagicMenu commodity (ENV:MagicMenu.prefs): menu look, behaviour, keys and colours.")
-AP_MODULE(mod, MagicMenu, "0.6 (28.11.2026)")
+AP_MODULE(mod, MagicMenu, "0.7 (27.12.2026)")

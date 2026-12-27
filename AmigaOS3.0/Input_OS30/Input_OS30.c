@@ -5,7 +5,7 @@
 #include "input_os3x.h"
 
 static const Module mod = {
-    .name = "Input_OS30", .title = "Input", .version = "0.3", .kind = MK_IFF, .file = "input.prefs",
+    .name = "Input_OS30", .title = "Input", .version = "0.4", .kind = MK_IFF, .file = "input.prefs",
     .cat_load = 3002, .cat_save = 3003, .txt_load = "Load Input Preferences", .txt_save = "Save Input Preferences",
     .editor = "SYS:Prefs/Input",
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,                 /* an INPT chunk under 44 bytes: an IFF error (0x15dc) */
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.0 Input 39.2",
            "Mouse speed and acceleration, double-click delay, key repeat delay and rate, and the keymap (input.prefs), as AmigaOS 3.0's Input editor.",
            "AmigaOS 3.0")
-AP_MODULE(mod, Input_OS30, "0.3 (28.11.2026)")
+AP_MODULE(mod, Input_OS30, "0.4 (27.12.2026)")

@@ -1405,7 +1405,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "Executive", .title = "Executive", .version = "0.4", .kind = MK_ACTION, .editor = "SYS:Prefs/Executive",
+    .name = "Executive", .title = "Executive", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/Executive",
     .categories = AP_CATEGORY_SYSTEM, .mflags = MF_NOICON,
     .page = PAGE(page), .wintitle = "ExecutivePrefs 2.10", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_ex),
@@ -1414,4 +1414,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "ExecutivePrefs 2.10 (Petri Nordlund)",
         "Settings of the Executive task scheduler (Executive.prefs): priority ranges, options and the lists of programs scheduled or not.")
-AP_MODULE(mod, Executive, "0.4 (28.11.2026)")
+AP_MODULE(mod, Executive, "0.5 (27.12.2026)")

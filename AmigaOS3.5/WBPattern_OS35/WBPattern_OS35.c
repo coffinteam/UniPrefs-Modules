@@ -870,7 +870,7 @@ static void wbp35_exit(void)
 AP_CHUNK_MIN(wbp9_check, 24, 1)
 
 static const Module mod = {
-    .name = "WBPattern_OS35", .title = "WBPattern", .version = "0.5", .kind = MK_IFF,
+    .name = "WBPattern_OS35", .title = "WBPattern", .version = "0.6", .kind = MK_IFF,
     /* every file read is made what 44.16's window writes back (wbp35_normalise); PRHD version 0 only (0xc04);
      * e cleared on the ENVARC: and Save As files (0xdb2), not on ENV: */
     .mflags = MF_VARCHUNKS | MF_AFTERLOAD | MF_EXT, .xflags = XF_F35_READER, .check_chunk = wbp9_check, .after_load = wbp35_normalise,
@@ -888,4 +888,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 WBPattern 44.16",
            "Backdrops of the Workbench window, the other windows and the screen: a picture with its quality or a 16x16 pattern of up to 3 planes (wbpattern.prefs).",
            "AmigaOS 3.5")
-AP_MODULE(mod, WBPattern_OS35, "0.5 (28.11.2026)")
+AP_MODULE(mod, WBPattern_OS35, "0.6 (27.12.2026)")

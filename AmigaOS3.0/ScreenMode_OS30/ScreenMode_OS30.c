@@ -7,7 +7,7 @@
 #include "screenmode_os3x.h"
 
 static const Module mod = {
-    .name = "ScreenMode_OS30", .title = "Screenmode", .version = "0.2",
+    .name = "ScreenMode_OS30", .title = "Screenmode", .version = "0.3",
     SCREENMODE3_COMMON,
     .categories = AP_CATEGORY_OS30,      /* an editor of AmigaOS 3.0: that category only */
 };
@@ -16,4 +16,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.0 ScreenMode 39.5",
            "The Workbench screen's display mode, size, depth and autoscroll of AmigaOS 3.0 (screenmode.prefs).",
            "AmigaOS 3.0")
-AP_MODULE(mod, ScreenMode_OS30, "0.2 (25.11.2026)")
+AP_MODULE(mod, ScreenMode_OS30, "0.3 (27.12.2026)")

@@ -543,7 +543,7 @@ static void wb_exit(void)
 #endif
 
 static const Module mod = {
-    .name = "Workbench_OS39", .title = "Workbench", .version = "0.9", .kind = MK_IFF,
+    .name = "Workbench_OS39", .title = "Workbench", .version = "0.10", .kind = MK_IFF,
     /* Save: ENV (0x2256) then ENVARC (0x2266), both written whatever the first gave; Restore reads ENV again
      * (0x2036); no protection bits; PRHD never read, only its place (0x281c); a WBNC read empties the device
      * list (0x2858) */
@@ -563,4 +563,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "Workbench Preferences clone Ghostbuster V2.1 (Matthew Allatt)",
         "Workbench settings (workbench.prefs): icons, title bar, borders, image quality and which devices are shown.",
            "AmigaOS 3.9")
-AP_MODULE(mod, Workbench_OS39, "0.9 (28.11.2026)")
+AP_MODULE(mod, Workbench_OS39, "0.10 (27.12.2026)")

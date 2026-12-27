@@ -796,7 +796,7 @@ AP_CHUNK_MIN(ic323_check, 0, 1)
 
 static const Module mod = {
     /* "ENV:Sys/IControl.prefs" (h0+0x968), "ENVARC:Sys/IControl.prefs" (h0+0x9b6) */
-    .name = "IControl_OS323", .title = "IControl", .version = "0.3", .kind = MK_IFF, .file = "IControl.prefs",
+    .name = "IControl_OS323", .title = "IControl", .version = "0.4", .kind = MK_IFF, .file = "IControl.prefs",
     .editor = "SYS:Prefs/IControl",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init, .keep_ids = ic_keep,
     /* ReadChunkBytes(min(size, 38)) (0x1834), any PRHD (0x4dae), SetProtection(name, FIBF_EXECUTE) on every file
@@ -813,4 +813,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 IControl 47.23",
            "Intuition settings of AmigaOS 3.2.3 (IControl.prefs): screen drag, menu snap, off-screen windows, pointer hover, border gadget look and the exception list.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, IControl_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, IControl_OS323, "0.4 (27.12.2026)")

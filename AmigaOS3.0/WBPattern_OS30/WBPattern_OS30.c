@@ -11,4 +11,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.0 WBPattern 39.11",
            "Backdrops of the Workbench window, the other windows and the screen: a picture or a 16x16 pattern (wbpattern.prefs), as the AmigaOS 3.0 editor.",
            "AmigaOS 3.0")
-AP_MODULE(mod, WBPattern_OS30, "0.4 (28.11.2026)")
+AP_MODULE(mod, WBPattern_OS30, "0.5 (27.12.2026)")

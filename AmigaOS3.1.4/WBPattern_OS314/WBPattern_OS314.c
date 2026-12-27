@@ -904,7 +904,7 @@ static void wbp4_exit(void)
 AP_CHUNK_MIN(wbp_check, 24, -1)
 
 static const Module mod = {
-    .name = "WBPattern_OS314", .title = "WBPattern", .version = "0.4", .kind = MK_IFF,
+    .name = "WBPattern_OS314", .title = "WBPattern", .version = "0.5", .kind = MK_IFF,
     /* every file read is made what 45.7 writes back (wbp4_normalise); PRHD's content is not checked (0x1afc), SetProtection on every file
      * written (0x1bee) */
     .mflags = MF_VARCHUNKS | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT | MF_AFTERLOAD, .xflags = XF_OS3X_READER, .check_chunk = wbp_check, .after_load = wbp4_normalise,
@@ -921,4 +921,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 WBPattern 45.7",
            "Backdrops of the Workbench window, the other windows and the screen: a picture or a 16x16 pattern of up to 8 planes, and the picture quality (WBPattern.prefs), as the AmigaOS 3.1.4 editor.",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, WBPattern_OS314, "0.4 (28.11.2026)")
+AP_MODULE(mod, WBPattern_OS314, "0.5 (27.12.2026)")

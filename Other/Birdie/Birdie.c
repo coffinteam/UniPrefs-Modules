@@ -926,7 +926,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "Birdie", .title = "Birdie", .version = "0.1", .kind = MK_ACTION, .editor = "SYS:Prefs/Birdie",
+    .name = "Birdie", .title = "Birdie", .version = "0.2", .kind = MK_ACTION, .editor = "SYS:Prefs/Birdie",
     .categories = AP_CATEGORY_LOOK, .mflags = MF_EXT, .cli = bd_cli,
     .page = PAGE(page), .wintitle = "Birdie Preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_bd),
@@ -936,4 +936,4 @@ AP_INFO("Renaud Schweingruber",
         "Birdie Prefs 1.31 (Trond Werner Hansen)",
         "Settings of the Birdie 2000 window border patch (ENV:Birdie.prefs): balances, options, pattern list and the "
         "active window's colour or pattern; Birdie is restarted.")
-AP_MODULE(mod, Birdie, "0.1 (28.11.2026)")
+AP_MODULE(mod, Birdie, "0.2 (27.12.2026)")

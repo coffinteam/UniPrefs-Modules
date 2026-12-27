@@ -798,7 +798,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "ToolsPrefs", .title = "ToolsDaemon", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/ToolsPrefs",
+    .name = "ToolsPrefs", .title = "ToolsDaemon", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/ToolsPrefs",
     .categories = AP_CATEGORY_INPUT,
     .page = PAGE(page), .wintitle = "ToolsDaemon Preferences 2.1b", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_td),
@@ -807,4 +807,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "ToolsPrefs 45.000, ToolsDaemon 2.2 editor (Nico Francois)",
         "The Workbench Tools menu of ToolsDaemon (S:ToolsDaemon.menu): menus, commands and hotkeys.")
-AP_MODULE(mod, ToolsPrefs, "0.5 (25.11.2026)")
+AP_MODULE(mod, ToolsPrefs, "0.6 (27.12.2026)")

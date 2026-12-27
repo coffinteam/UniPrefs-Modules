@@ -553,7 +553,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "Translator", .title = "Translator", .version = "0.3", .kind = MK_ACTION,
+    .name = "Translator", .title = "Translator", .version = "0.4", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Translator",
     .categories = AP_CATEGORY_SOUND,
     .page = PAGE(page), .wintitle = "Translator Prefs", .after = AFTER(after), .exit = EXIT(ex),
@@ -563,4 +563,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "TranslatorPrefs 2.2 (Buster)",
         "translator.library settings (ENV:Sys/Translator.prefs): the accent and its markers, and the narrator presets (S:narr.prefs).")
-AP_MODULE(mod, Translator, "0.3 (25.11.2026)")
+AP_MODULE(mod, Translator, "0.4 (27.12.2026)")

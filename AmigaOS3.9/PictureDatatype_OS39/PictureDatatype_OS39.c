@@ -527,7 +527,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "PictureDatatype_OS39", .title = "Picture", .version = "0.4", .kind = MK_ACTION,
+    .name = "PictureDatatype_OS39", .title = "Picture", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Datatypes/PictDT", .categories = AP_CATEGORY_OS39,
     .page = PAGE(page), .wintitle = "Picture.datatype", .exit = EXIT(ex),
     .write = WRITE(write_pd),
@@ -537,4 +537,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 PictDT 45.3",
         "picture.datatype settings: the programs forced to the V43 interface and high-colour dithering.",
            "AmigaOS 3.9")
-AP_MODULE(mod, PictureDatatype_OS39, "0.4 (25.11.2026)")
+AP_MODULE(mod, PictureDatatype_OS39, "0.5 (27.12.2026)")

@@ -1474,7 +1474,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "DefaultIcons_OS323", .title = "DefaultIcons", .version = "0.2", .kind = MK_ACTION,
+    .name = "DefaultIcons_OS323", .title = "DefaultIcons", .version = "0.3", .kind = MK_ACTION,
     .editor = "SYS:Prefs/DefaultIcons", .categories = AP_CATEGORY_OS323,
     .page = PAGE(page), .wintitle = "Default Icons Preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_di),
@@ -1485,4 +1485,4 @@ AP_INFO_OS("Renaud Schweingruber", "AmigaOS 3.2.3 DefaultIcons 47.21",
            "The file types of the default icons (ENV:DefIcons.prefs), a tree of types with the rules that recognise "
            "a file, and their icons ENVARC:sys/def_<type>.info.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, DefaultIcons_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, DefaultIcons_OS323, "0.3 (27.12.2026)")

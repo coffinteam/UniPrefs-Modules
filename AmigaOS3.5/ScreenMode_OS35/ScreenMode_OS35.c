@@ -488,7 +488,7 @@ static void sm35_exit(void)
 #endif /* AP_NO_GUI */
 
 static const Module mod = {
-    .name = "ScreenMode_OS35", .title = "Screenmode", .version = "0.2", .kind = MK_IFF, .file = SM35_FILE,
+    .name = "ScreenMode_OS35", .title = "Screenmode", .version = "0.3", .kind = MK_IFF, .file = SM35_FILE,
     .editor = "SYS:Prefs/ScreenMode",
     /* the 3.5 shell: ENVARC then ENV (stops at an ENVARC error, 0x2dda), e cleared on ENVARC and Save As only
      * (0xda6), PRHD version 0 only (0xbfc), a short SCRM is an IFF error (0x2e36) */
@@ -506,4 +506,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Screenmode 44.13",
            "The Workbench screen's display mode, size, depth and autoscroll of AmigaOS 3.5 (screenmode.prefs).",
            "AmigaOS 3.5")
-AP_MODULE(mod, ScreenMode_OS35, "0.2 (25.11.2026)")
+AP_MODULE(mod, ScreenMode_OS35, "0.3 (27.12.2026)")

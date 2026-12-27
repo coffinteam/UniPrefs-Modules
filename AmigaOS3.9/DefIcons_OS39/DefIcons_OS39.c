@@ -1816,7 +1816,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "DefIcons_OS39", .title = "DefIcons", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/DefIcons",
+    .name = "DefIcons_OS39", .title = "DefIcons", .version = "0.7", .kind = MK_ACTION, .editor = "SYS:Prefs/DefIcons",
     .categories = AP_CATEGORY_OS39,
     .page = PAGE(page), .wintitle = "DefIcons preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_di),
@@ -1827,4 +1827,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 DefIcons 45.13",
         "The file types DefIcons recognises (ENV:deficons.prefs): a tree of types, each with its detection rules.",
            "AmigaOS 3.9")
-AP_MODULE(mod, DefIcons_OS39, "0.6 (25.11.2026)")
+AP_MODULE(mod, DefIcons_OS39, "0.7 (27.12.2026)")

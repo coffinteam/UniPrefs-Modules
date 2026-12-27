@@ -20,7 +20,7 @@ static Object *page(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "GIFDatatype", .title = "akGIF", .version = "0.4", .kind = MK_ACTION,
+    .name = "GIFDatatype", .title = "akGIF", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Datatypes/akGIFPrefs",
     .categories = AP_CATEGORY_DATATYPES,
     .page = PAGE(page), .wintitle = "akGIF MUI-Preferences", .exit = EXIT(ak_exit),
@@ -30,4 +30,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "akGIF V43.2 (Achim Stegemann)",
         "Settings of the akGIF picture datatype (ENV:Datatypes/akGIF.prefs).")
-AP_MODULE(mod, GIFDatatype, "0.4 (25.11.2026)")
+AP_MODULE(mod, GIFDatatype, "0.5 (27.12.2026)")

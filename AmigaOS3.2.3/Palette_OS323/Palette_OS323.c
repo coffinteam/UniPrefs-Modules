@@ -12,7 +12,7 @@
 #include "palette_os3x.h"
 
 static const Module mod = {
-    .name = "Palette_OS323", .title = "Palette", .version = "0.3", .kind = MK_IFF,
+    .name = "Palette_OS323", .title = "Palette", .version = "0.4", .kind = MK_IFF,
     /* PALT of another size: error 4 (C+0x1c68); PRHD read (6 bytes), contents not checked (C+0x5aa6); every file
      * written with SetProtection(name, FIBF_EXECUTE) (C+0x5b80), ENV: too; a file of 12 pens completed after
      * every read (C+0x1c34) */
@@ -32,4 +32,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Palette 47.22",
            "The 8 screen colours and the 13 pens the system draws with, menu edges included, for 4-colour screens and for more (Palette.prefs), as AmigaOS 3.2.3's Palette editor.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Palette_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, Palette_OS323, "0.4 (27.12.2026)")

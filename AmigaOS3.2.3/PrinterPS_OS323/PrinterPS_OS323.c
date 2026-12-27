@@ -9,7 +9,7 @@
 
 static const Module mod = {
     /* "ENV:Sys/PrinterPS.prefs", "ENVARC:Sys/PrinterPS.prefs" (0x19ba, 0x19d2; without UNIT, 0x1a9a) */
-    .name = "PrinterPS_OS323", .title = "PostScript printer", .version = "0.3", .kind = MK_IFF,
+    .name = "PrinterPS_OS323", .title = "PostScript printer", .version = "0.4", .kind = MK_IFF,
     /* PSPD under 124 bytes: error 4 (0x1aee); PRHD read, not checked (0x4b76); every file written gets
      * SetProtection(name, FIBF_EXECUTE) (0x4c50), ENV: too */
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT,
@@ -28,4 +28,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 PrinterPS 47.11",
            "Settings of the PostScript printer driver: paper, margins, fonts and graphics (PrinterPS.prefs), as the AmigaOS 3.2.3 editor.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, PrinterPS_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, PrinterPS_OS323, "0.4 (27.12.2026)")

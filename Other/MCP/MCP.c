@@ -516,7 +516,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "MCP", .title = "MCP", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/MCP",
+    .name = "MCP", .title = "MCP", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/MCP",
     .categories = AP_CATEGORY_INPUT, .mflags = MF_EXT, .xflags = XF_KEEP_EDITOR,   /* the option pages */
     .page = PAGE(page), .exit = EXIT(ex), .write = WRITE(write_mcp),
     .wintitle = "MCP Preferences",
@@ -525,4 +525,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "MCP Preferences 1.48 (D. Gropp)",
         "Switches the features and patches of MCP, the Master Control Program, on or off (ENV:MCP2/MCP.config). Option pages stay in the original editor.")
-AP_MODULE(mod, MCP, "0.5 (28.11.2026)")
+AP_MODULE(mod, MCP, "0.6 (27.12.2026)")

@@ -9,7 +9,7 @@
 #include "printer_os3x9.h"
 
 static const Module mod = {
-    .name = "Printer_OS35", .title = "Printer", .version = "0.5", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 8001, .cat_save = 8002, .txt_load = "Load Printer Preferences", .txt_save = "Save Printer Preferences", .file = "printer.prefs",
+    .name = "Printer_OS35", .title = "Printer", .version = "0.6", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 8001, .cat_save = 8002, .txt_load = "Load Printer Preferences", .txt_save = "Save Printer Preferences", .file = "printer.prefs",
     .editor = "SYS:Prefs/Printer",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init,
     .categories = AP_CATEGORY_OS35,      /* an editor of AmigaOS 3.5: that category only */
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Printer 44.20",
            "Printer driver, port, paper, text and graphics settings of units 0-9 (printer.prefs), as AmigaOS 3.5's Printer editor.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Printer_OS35, "0.5 (28.11.2026)")
+AP_MODULE(mod, Printer_OS35, "0.6 (27.12.2026)")

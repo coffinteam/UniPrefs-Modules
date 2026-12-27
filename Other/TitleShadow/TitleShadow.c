@@ -569,7 +569,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "TitleShadow", .title = "TitleShadow", .version = "0.3", .kind = MK_ACTION,
+    .name = "TitleShadow", .title = "TitleShadow", .version = "0.4", .kind = MK_ACTION,
     .editor = "SYS:Prefs/TitleShadow",
     .categories = AP_CATEGORY_LOOK,
     .page = PAGE(page), .wintitle = "TitleShadow Preferences 1.0", .after = AFTER(after), .exit = EXIT(ex),
@@ -579,4 +579,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "TitleShadowPrefs 1.0 (Peter Gordon)",
         "Settings of the TitleShadow commodity (ENV:titleshadow.prefs): title bar text shadow and pens of each public screen.")
-AP_MODULE(mod, TitleShadow, "0.3 (25.11.2026)")
+AP_MODULE(mod, TitleShadow, "0.4 (27.12.2026)")

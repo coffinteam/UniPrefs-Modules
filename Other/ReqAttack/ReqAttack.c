@@ -2137,7 +2137,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "ReqAttack", .title = "ReqAttack", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/RAPrefsMUI",
+    .name = "ReqAttack", .title = "ReqAttack", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/RAPrefsMUI",
     .categories = AP_CATEGORY_LOOK,
     .page = PAGE(page), .wintitle = "ReqAttackPrefs Main", .exit = EXIT(ex),
     .write = WRITE(write_ra),
@@ -2146,4 +2146,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "RAPrefsMUI 2.0 (Jacek Piszczek)",
         "ReqAttack's requester settings (ENV:ReqAttack.prefs): look, images, sounds and per-program sections, and its AHI mode.")
-AP_MODULE(mod, ReqAttack, "0.5 (28.11.2026)")
+AP_MODULE(mod, ReqAttack, "0.6 (27.12.2026)")

@@ -33,7 +33,7 @@ static Object *page_conn(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "OnConnect", .title = "Auto-start on connect", .version = "0.6", .kind = MK_ENV,
+    .name = "OnConnect", .title = "Auto-start on connect", .version = "0.7", .kind = MK_ENV,
     .keys = conn_keys, .nkeys = SIZEOF(conn_keys),
     .categories = AP_CATEGORY_NETWORK,
     .page = PAGE(page_conn), .wintitle = "Auto-start on connect",
@@ -42,4 +42,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "-",
         "What the system starts once the network is up (ENV: variables read by S:Network-Startup): ApolloExplorer, DropBox, SMB, NFS, NTP clock, Synergy.")
-AP_MODULE(mod, OnConnect, "0.6 (25.11.2026)")
+AP_MODULE(mod, OnConnect, "0.7 (27.12.2026)")

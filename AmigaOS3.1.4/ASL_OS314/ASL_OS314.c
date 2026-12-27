@@ -10,7 +10,7 @@
  * checked (0x2648); an "ASL " chunk under 26 bytes = "Error processing IFF file" (0x1040); Restore = the settings
  * after start-up (0x9d0); Last Saved without the file = an error (0x9bc); file requester titles 51001/51002 */
 static const Module mod = {
-    .name = "ASL_OS314", .title = "ASL", .version = "0.2", .kind = MK_IFF, .file = "ASL.prefs",
+    .name = "ASL_OS314", .title = "ASL", .version = "0.3", .kind = MK_IFF, .file = "ASL.prefs",
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,
     .cat_load = 51001, .cat_save = 51002, .txt_load = "Load ASL Preferences", .txt_save = "Save ASL Preferences",
     .editor = "SYS:Prefs/Asl",
@@ -24,4 +24,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 Asl 45.4",
            "ASL file requester settings of AmigaOS 3.1.4 (ASL.prefs): its position, size, override and how the files are sorted.",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, ASL_OS314, "0.2 (25.11.2026)")
+AP_MODULE(mod, ASL_OS314, "0.3 (27.12.2026)")

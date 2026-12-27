@@ -85,7 +85,7 @@ static Object *page_icontrol(Page *p)
 
 static const Module mod = {
     /* "ENV:Sys/icontrol.prefs" (h1+0x2638), "ENVARC:Sys/icontrol.prefs" (h1+0x264f) */
-    .name = "IControl_OS35", .title = "IControl", .version = "0.2", .kind = MK_IFF, .file = "icontrol.prefs",
+    .name = "IControl_OS35", .title = "IControl", .version = "0.3", .kind = MK_IFF, .file = "icontrol.prefs",
     .editor = "SYS:Prefs/IControl",
     .chunks = ictl_ch, .nchunks = SIZEOF(ictl_ch), .keys = ictl_keys, .nkeys = SIZEOF(ictl_keys),
     .init = ictl_init,
@@ -102,4 +102,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 IControl 44.11",
            "Intuition settings of AmigaOS 3.5 (icontrol.prefs): screen drag qualifiers, screen menu snap, text gadget filter, avoid flicker and mode promotion.",
            "AmigaOS 3.5")
-AP_MODULE(mod, IControl_OS35, "0.2 (25.11.2026)")
+AP_MODULE(mod, IControl_OS35, "0.3 (27.12.2026)")

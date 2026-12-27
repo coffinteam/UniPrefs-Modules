@@ -6,7 +6,7 @@
 #include "palette_os3x.h"
 
 static const Module mod = {
-    .name = "Palette_OS31", .title = "Palette", .version = "0.3", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,
+    .name = "Palette_OS31", .title = "Palette", .version = "0.4", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,
     .cat_load = 20003, .cat_save = 20004, .txt_load = "Load Palette Preferences", .txt_save = "Save Palette Preferences",
     .file = "palette.prefs", .editor = PAL3_EDITOR,
     .chunks = pal3_ch, .nchunks = SIZEOF(pal3_ch),
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1 Palette 40.2",
            "The 8 screen colours and the pens the system draws with, for 4-colour screens and for more colours (palette.prefs), as the AmigaOS 3.1 editor.",
            "AmigaOS 3.1")
-AP_MODULE(mod, Palette_OS31, "0.3 (28.11.2026)")
+AP_MODULE(mod, Palette_OS31, "0.4 (27.12.2026)")

@@ -12,7 +12,7 @@
  * (0x15ee); Restore = the settings after start-up (0xc3c); Last Saved without the file = an error (0xc2c); file
  * requester titles 51001/51002 (0x12e4, 0x1302) */
 static const Module mod = {
-    .name = "ASL_OS323", .title = "ASL", .version = "0.2", .kind = MK_IFF, .file = "ASL.prefs",
+    .name = "ASL_OS323", .title = "ASL", .version = "0.3", .kind = MK_IFF, .file = "ASL.prefs",
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,
     .cat_load = 51001, .cat_save = 51002, .txt_load = "Load ASL Preferences", .txt_save = "Save ASL Preferences",
     .editor = "SYS:Prefs/Asl",
@@ -26,4 +26,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Asl 47.7",
            "ASL file requester settings of AmigaOS 3.2.3 (ASL.prefs): its position, size, override and how the files are sorted.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, ASL_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, ASL_OS323, "0.3 (27.12.2026)")

@@ -4783,11 +4783,11 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "VisualPrefs", .title = "VisualPrefs", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/GUI",
+    .name = "VisualPrefs", .title = "VisualPrefs", .version = "0.7", .kind = MK_ACTION, .editor = "SYS:Prefs/GUI",
     .categories = AP_CATEGORY_LOOK, .wintitle = "GUI Preferences",
     .page = PAGE(page), .exit = EXIT(ex), .write = WRITE(write_gui),
 };
 AP_INFO("Renaud Schweingruber",
         "GUI 41.33, VisualPrefs (Massimo Tantignone)",
         "The look of windows and gadgets drawn by VisualPrefs (ENV:Sys/gui.prefs) and the Workbench pens it keeps in palette.prefs.")
-AP_MODULE(mod, VisualPrefs, "0.6 (27.12.2026)")
+AP_MODULE(mod, VisualPrefs, "0.7 (27.12.2026)")

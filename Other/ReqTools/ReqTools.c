@@ -512,7 +512,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "ReqTools", .title = "ReqTools", .version = "0.4", .kind = MK_ACTION, .editor = "SYS:Prefs/ReqTools",
+    .name = "ReqTools", .title = "ReqTools", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/ReqTools",
     .categories = AP_CATEGORY_LOOK,
     .page = PAGE(page), .wintitle = "ReqTools Preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_rt),
@@ -521,4 +521,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "ReqTools 38.281 (Nico Francois, Magnus Holmgren)",
         "Settings of reqtools.library (Env:ReqTools.prefs): size, position and offsets of each requester type, and options.")
-AP_MODULE(mod, ReqTools, "0.4 (25.11.2026)")
+AP_MODULE(mod, ReqTools, "0.5 (27.12.2026)")

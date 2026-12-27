@@ -708,7 +708,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "PopupMenu", .title = "PopupMenu", .version = "0.6", .kind = MK_ACTION, .editor = "SYS:Prefs/PopupMenu",
+    .name = "PopupMenu", .title = "PopupMenu", .version = "0.7", .kind = MK_ACTION, .editor = "SYS:Prefs/PopupMenu",
     .categories = AP_CATEGORY_INPUT,
     .page = PAGE(page), .wintitle = "PopupMenu Settings", .exit = EXIT(ex),
     .write = WRITE(write_pm),
@@ -717,4 +717,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "PopupMenuPrefs_MUI 0.9.1 (Henrik Isaksson)",
         "Settings of popupmenu.library (ENV:PopupMenu.cfg): colours, borders, images, spacing, text and behaviour of pop-up menus.")
-AP_MODULE(mod, PopupMenu, "0.6 (28.11.2026)")
+AP_MODULE(mod, PopupMenu, "0.7 (27.12.2026)")

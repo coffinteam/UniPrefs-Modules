@@ -406,7 +406,7 @@ static void wb_exit(void)
 
 static const Module mod = {
     /* "ENV:Sys/workbench.prefs" (h1+0x2c78), "ENVARC:Sys/workbench.prefs" (h1+0x2c90) */
-    .name = "Workbench_OS35", .title = "Workbench", .version = "0.3", .kind = MK_IFF, .file = "workbench.prefs",
+    .name = "Workbench_OS35", .title = "Workbench", .version = "0.4", .kind = MK_IFF, .file = "workbench.prefs",
     .editor = "SYS:Prefs/Workbench",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init, .keep_ids = wb_keep,
     /* ReadChunkBytes(30) into a buffer, taken only when it gives 30, else its count is the error (h1+0x2a64);
@@ -424,4 +424,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Workbench 44.10",
            "Workbench settings of AmigaOS 3.5 (workbench.prefs): stack, selection delay, icon quality and border, colour icons, NewIcons and hidden devices.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Workbench_OS35, "0.3 (25.11.2026)")
+AP_MODULE(mod, Workbench_OS35, "0.4 (27.12.2026)")

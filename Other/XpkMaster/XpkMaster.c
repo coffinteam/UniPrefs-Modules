@@ -640,7 +640,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "XpkMaster", .title = "XPK compression", .version = "0.3", .kind = MK_ACTION,
+    .name = "XpkMaster", .title = "XPK compression", .version = "0.4", .kind = MK_ACTION,
     .editor = "SYS:Prefs/XpkMaster",
     .categories = AP_CATEGORY_SYSTEM,
     .page = PAGE(page), .wintitle = "XpkMaster Preferences", .after = AFTER(after), .exit = EXIT(ex),
@@ -650,4 +650,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "XpkMaster 1.31 (SDI)",
         "Settings of xpkmaster.library (ENV:xpkmaster.prefs): the default packer and the packer entries chosen by file name pattern.")
-AP_MODULE(mod, XpkMaster, "0.3 (25.11.2026)")
+AP_MODULE(mod, XpkMaster, "0.4 (27.12.2026)")

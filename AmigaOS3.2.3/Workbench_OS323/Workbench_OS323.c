@@ -693,7 +693,7 @@ static void ex(void)
 AP_CHUNK_MIN(wb323_check, 0, -1)
 
 static const Module mod = {
-    .name = "Workbench_OS323", .title = "Workbench", .version = "0.2", .kind = MK_IFF, .file = "Workbench.prefs",
+    .name = "Workbench_OS323", .title = "Workbench", .version = "0.3", .kind = MK_IFF, .file = "Workbench.prefs",
     .editor = "SYS:Prefs/Workbench",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init, .keep_ids = wb_keep,
     /* ReadChunkBytes(50) takes any length (0x1aaa), PRHD content not checked (0x49f6), SetProtection on every file
@@ -711,4 +711,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Workbench 47.33",
            "Workbench settings (Workbench.prefs): stack, delays, icon quality and border, colour icons, NewIcons, drawers, screen title format and hidden devices.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Workbench_OS323, "0.2 (25.11.2026)")
+AP_MODULE(mod, Workbench_OS323, "0.3 (27.12.2026)")

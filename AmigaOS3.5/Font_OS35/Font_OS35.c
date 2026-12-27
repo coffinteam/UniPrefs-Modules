@@ -9,7 +9,7 @@
 #include "font_os39.h"
 
 static const Module mod = {
-    .name = "Font_OS35", .title = "Fonts", .version = "0.3", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 1001, .cat_save = 1002, .txt_load = "Load Font Preferences", .txt_save = "Save Font Preferences", .file = "font.prefs",
+    .name = "Font_OS35", .title = "Fonts", .version = "0.4", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 1001, .cat_save = 1002, .txt_load = "Load Font Preferences", .txt_save = "Save Font Preferences", .file = "font.prefs",
     .editor = "SYS:Prefs/Font",
     .chunks = font_ch, .nchunks = SIZEOF(font_ch),
     .keys = font_keys, .nkeys = SIZEOF(font_keys),
@@ -22,4 +22,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Font 44.21",
            "The Workbench icon text, system default text and screen text fonts (font.prefs), as AmigaOS 3.5's Font editor.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Font_OS35, "0.3 (25.11.2026)")
+AP_MODULE(mod, Font_OS35, "0.4 (27.12.2026)")

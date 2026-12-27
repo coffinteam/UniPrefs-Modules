@@ -481,7 +481,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "NetPrinter", .title = "Network printer", .version = "0.4", .kind = MK_ACTION,
+    .name = "NetPrinter", .title = "Network printer", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Printing/NetPrinter", .categories = AP_CATEGORY_NETWORK, .mflags = MF_NOICON,
     .page = PAGE(page), .wintitle = "NetPrinterPrefs 1.15 (02.02.2012) \xa9 Guido Mersmann - Amiga 68K", .exit = EXIT(ex),
     .write = WRITE(write_np),
@@ -490,4 +490,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "NetPrinterPrefs 1.15 (Guido Mersmann)",
         "The 16 units of netprinter.device: printer host, port and protocol of each unit (ENV:netprinter.<unit>.config).")
-AP_MODULE(mod, NetPrinter, "0.4 (28.11.2026)")
+AP_MODULE(mod, NetPrinter, "0.5 (27.12.2026)")

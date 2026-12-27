@@ -28,7 +28,7 @@ static Object *page(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "SVGDatatype", .title = "akSVG", .version = "0.4", .kind = MK_ACTION,
+    .name = "SVGDatatype", .title = "akSVG", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Datatypes/akSVGPrefs",
     .categories = AP_CATEGORY_DATATYPES,
     .page = PAGE(page), .wintitle = "akSVG MUI-Preferences", .exit = EXIT(ak_exit),
@@ -38,4 +38,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "akSVG V43.2 (Achim Stegemann)",
         "Settings of the akSVG picture datatype (ENV:Datatypes/akSVG.prefs).")
-AP_MODULE(mod, SVGDatatype, "0.4 (25.11.2026)")
+AP_MODULE(mod, SVGDatatype, "0.5 (27.12.2026)")

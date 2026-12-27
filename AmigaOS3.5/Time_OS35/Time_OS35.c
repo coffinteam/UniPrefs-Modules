@@ -11,7 +11,7 @@
 #include "time_os3x9.h"
 
 static const Module mod = {
-    .name = "Time_OS35", .title = "Time", .version = "0.3", .kind = MK_ACTION, .editor = "SYS:Prefs/Time",
+    .name = "Time_OS35", .title = "Time", .version = "0.4", .kind = MK_ACTION, .editor = "SYS:Prefs/Time",
     .categories = AP_CATEGORY_OS35,      /* a base AmigaOS editor: that category only */
     .page = PAGE(page), .wintitle = "Time Preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_time),
@@ -22,4 +22,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Time 44.12",
            "The system date and time on a calendar; Save also sets the battery-backed clock.",
            "AmigaOS 3.5")
-AP_MODULE(mod, Time_OS35, "0.3 (25.11.2026)")
+AP_MODULE(mod, Time_OS35, "0.4 (27.12.2026)")

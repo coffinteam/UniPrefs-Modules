@@ -144,7 +144,7 @@ static Object *page_serial(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "Serial_OS39", .title = "Serial", .version = "0.7", .kind = MK_IFF,
+    .name = "Serial_OS39", .title = "Serial", .version = "0.8", .kind = MK_IFF,
     .mflags = MF_ENVFIRST | MF_NOSTOP | MF_NOPROTECT | MF_RESTORE_ENV | MF_MISS_DEF | MF_NOICON | MF_ASL_PLAIN | MF_PRHD_ANY
               | MF_AFTERLOAD | MF_EXT, .xflags = XF_PRHD_SHORT, /* PRHD found by FindProp, never looked at (0xa72) */
     .cat_load = 11001, .cat_save = 11002, .txt_load = "Load Serial Preferences", .txt_save = "Save Serial Preferences", .file = "Serial.prefs",
@@ -161,4 +161,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "Serial V1.0 (Dirk Tietke)",
         "Serial port unit 0: baud rate, buffer size, data bits, parity, stop bits and handshake (Serial.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, Serial_OS39, "0.7 (25.11.2026)")
+AP_MODULE(mod, Serial_OS39, "0.8 (27.12.2026)")

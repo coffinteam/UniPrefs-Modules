@@ -10,7 +10,7 @@
 #include "reaction_os3x9.h"
 
 static const Module mod = {
-    .name = "ReAction_OS39", .title = "ReAction", .version = "0.6", .kind = MK_IFF, .cat_load = 22001, .cat_save = 22002, .txt_load = "Load Reaction Preferences", .txt_save = "Save Reaction Preferences", .file = "reaction.prefs",
+    .name = "ReAction_OS39", .title = "ReAction", .version = "0.7", .kind = MK_IFF, .cat_load = 22001, .cat_save = 22002, .txt_load = "Load Reaction Preferences", .txt_save = "Save Reaction Preferences", .file = "reaction.prefs",
     .editor = "SYS:Prefs/ReAction",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init,
     .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER,             /* 0x2362: a RACT under 546 bytes ends the read with an IFF error */
@@ -22,4 +22,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 Reaction 45.1",
         "Look of ReAction gadgets: refreshing, fonts, backdrop pattern and group labels (reaction.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, ReAction_OS39, "0.6 (25.11.2026)")
+AP_MODULE(mod, ReAction_OS39, "0.7 (27.12.2026)")

@@ -556,7 +556,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "Calibration14", .title = "14-bit audio calibration", .version = "0.4", .kind = MK_ACTION,
+    .name = "Calibration14", .title = "14-bit audio calibration", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/14BitCalibration",
     .categories = AP_CATEGORY_SOUND,
     .page = PAGE(page), .wintitle = "14 bit driver calibration", .after = AFTER(after), .exit = EXIT(ex),
@@ -566,4 +566,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "14Bit Calibration 1.1 (Christian Buchner, stereo by Henryk Richter)",
         "Calibration table of the 14-bit Paula output for AHI and CyberSound, set by ear with the test tone.")
-AP_MODULE(mod, Calibration14, "0.4 (28.11.2026)")
+AP_MODULE(mod, Calibration14, "0.5 (27.12.2026)")

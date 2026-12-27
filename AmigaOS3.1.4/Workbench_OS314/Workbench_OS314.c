@@ -399,7 +399,7 @@ static int before(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "Workbench_OS314", .title = "Workbench", .version = "0.3", .kind = MK_IFF, .file = "Workbench.prefs",
+    .name = "Workbench_OS314", .title = "Workbench", .version = "0.4", .kind = MK_IFF, .file = "Workbench.prefs",
     .editor = "SYS:Prefs/Workbench",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init, .keep_ids = wb_keep,
     /* ReadChunkBytes(40) must give 40 bytes (0x10e0), PRHD content not checked (0x2c84), SetProtection on
@@ -415,4 +415,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 Workbench 45.6",
            "Workbench settings (Workbench.prefs): stack, selection delay, icon quality and border, colour icons, NewIcons, title bar, volume gauge and hidden devices.",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, Workbench_OS314, "0.3 (25.11.2026)")
+AP_MODULE(mod, Workbench_OS314, "0.4 (27.12.2026)")

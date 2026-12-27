@@ -4,7 +4,7 @@
 #include "serial_os3x.h"
 
 static const Module mod = {
-    .name = "Serial_OS31", .title = "Serial", .version = "0.3",
+    .name = "Serial_OS31", .title = "Serial", .version = "0.4",
     SERIAL3_COMMON,
     .categories = AP_CATEGORY_OS31,      /* an editor of AmigaOS 3.1: that category only */
 };
@@ -13,4 +13,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1 Serial 39.1",
            "Serial port settings of AmigaOS 3.1: baud rate, input buffer size, handshaking, parity, data and stop bits (serial.prefs).",
            "AmigaOS 3.1")
-AP_MODULE(mod, Serial_OS31, "0.3 (25.11.2026)")
+AP_MODULE(mod, Serial_OS31, "0.4 (27.12.2026)")

@@ -7,7 +7,7 @@
 #include "palette_os39.h"
 
 static const Module mod = {
-    .name = "Palette_OS39", .title = "Palette", .version = "0.7", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 20001, .cat_save = 20002, .txt_load = "Load Palette Preferences", .txt_save = "Save Palette Preferences", .file = "palette.prefs",
+    .name = "Palette_OS39", .title = "Palette", .version = "0.8", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 20001, .cat_save = 20002, .txt_load = "Load Palette Preferences", .txt_save = "Save Palette Preferences", .file = "palette.prefs",
     .editor = "SYS:Prefs/Palette",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init,
     .categories = AP_CATEGORY_OS39,      /* a base AmigaOS editor: that category only */
@@ -19,4 +19,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 Palette 44.16",
         "The 8 screen colours and the pens the system draws with, for 4-colour screens and for more colours (palette.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, Palette_OS39, "0.7 (28.11.2026)")
+AP_MODULE(mod, Palette_OS39, "0.8 (27.12.2026)")

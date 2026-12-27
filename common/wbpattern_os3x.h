@@ -885,7 +885,7 @@ static void wbp3_exit(void)
 AP_CHUNK_MIN(wbp_check, 24, -1)
 
 #define WBP3_MODULE(NAME, CATEGORY) { \
-    .name = NAME, .title = "WBPattern", .version = "0.4", .kind = MK_IFF, .mflags = MF_VARCHUNKS | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT | MF_AFTERLOAD, .xflags = XF_OS3X_READER, .check_chunk = wbp_check, \
+    .name = NAME, .title = "WBPattern", .version = "0.5", .kind = MK_IFF, .mflags = MF_VARCHUNKS | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT | MF_AFTERLOAD, .xflags = XF_OS3X_READER, .check_chunk = wbp_check, \
     .after_load = wbp3_after_load, \
     .cat_load = 18005, .cat_save = 18006, .txt_load = "Load Backdrop Pattern", .txt_save = "Save Backdrop Pattern", \
     .file = "wbpattern.prefs", .editor = "SYS:Prefs/WBPattern", \

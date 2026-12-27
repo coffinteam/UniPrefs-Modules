@@ -5,7 +5,7 @@
 #include "pointer_os3x.h"
 
 static const Module mod = {
-    .name = "Pointer_OS31", .title = "Pointer", .version = "0.3", .kind = MK_IFF, .file = "pointer.prefs",
+    .name = "Pointer_OS31", .title = "Pointer", .version = "0.4", .kind = MK_IFF, .file = "pointer.prefs",
     .cat_load = 17005, .cat_save = 17006, .txt_load = "Load Pointer Preferences", .txt_save = "Save Pointer Preferences",
     .editor = "SYS:Prefs/Pointer",
     .mflags = MF_VARCHUNKS | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT | MF_AFTERLOAD, .xflags = XF_OS3X_READER,
@@ -20,4 +20,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1 Pointer 40.2",
            "The normal and the busy mouse pointer: image, hot spot, size and colours (pointer.prefs), as AmigaOS 3.1's Pointer editor.",
            "AmigaOS 3.1")
-AP_MODULE(mod, Pointer_OS31, "0.3 (28.11.2026)")
+AP_MODULE(mod, Pointer_OS31, "0.4 (27.12.2026)")

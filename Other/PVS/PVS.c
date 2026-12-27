@@ -349,7 +349,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "PVS", .title = "PVS", .version = "0.5", .kind = MK_ACTION, .editor = EDITOR,
+    .name = "PVS", .title = "PVS", .version = "0.6", .kind = MK_ACTION, .editor = EDITOR,
     .categories = AP_CATEGORY_DISPLAY, .mflags = MF_NOICON | MF_EXT,
     .xflags = XF_KEEP_EDITOR,     /* the monitor driver tooltypes */
     .page = PAGE(page), .wintitle = "Picasso96 Variable Setter (PVS)", .exit = EXIT(ex),
@@ -359,4 +359,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "PVS 3.8 (Ralph Torchia)",
         "The Picasso96 environment variables (ENV:Picasso96/). The monitor driver tooltypes stay in the original editor.")
-AP_MODULE(mod, PVS, "0.5 (28.11.2026)")
+AP_MODULE(mod, PVS, "0.6 (27.12.2026)")

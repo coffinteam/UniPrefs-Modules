@@ -197,7 +197,7 @@ static Object *page_asl(Page *p)
  * the reader (0x2350) stops only on "ASL ": any PRHD or none (MF_PRHD_ANY); a short chunk ends in an error
  * (ReadChunkBytes(26) short, then end of file = error 212, 0x241a-0x2450: MF_SIZE_ERROR) */
 static const Module mod = {
-    .name = "ASL_OS39", .title = "ASL", .version = "0.7", .kind = MK_IFF,
+    .name = "ASL_OS39", .title = "ASL", .version = "0.8", .kind = MK_IFF,
     .mflags = MF_NOSTOP | MF_NOPROTECT | MF_RESTORE_ENV | MF_ICON_PREF | MF_PRHD_ANY | MF_EXT, .xflags = XF_NEED_CHUNK | XF_CHUNK_FIRST | XF_PRHD_SHORT, .icon_tool = "Asl", .cat_load = 25027, .cat_save = 25028, .txt_load = "Load ASL preferences", .txt_save = "Save ASL preferences", .file = "asl.prefs",
     .editor = "SYS:Prefs/ASL",
     .chunks = asl_ch, .nchunks = SIZEOF(asl_ch),
@@ -211,4 +211,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 AslPrefs 45.9",
         "ASL file requester settings (asl.prefs): its position, size and how the files are sorted.",
            "AmigaOS 3.9")
-AP_MODULE(mod, ASL_OS39, "0.7 (25.11.2026)")
+AP_MODULE(mod, ASL_OS39, "0.8 (27.12.2026)")

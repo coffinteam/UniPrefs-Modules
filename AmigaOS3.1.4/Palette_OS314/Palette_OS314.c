@@ -10,7 +10,7 @@
 #include "palette_os3x.h"
 
 static const Module mod = {
-    .name = "Palette_OS314", .title = "Palette", .version = "0.3", .kind = MK_IFF,
+    .name = "Palette_OS314", .title = "Palette", .version = "0.4", .kind = MK_IFF,
     /* PALT under 400 bytes: error 4 (0x1294); PRHD read, contents not checked (0x4da0); every file written
      * with SetProtection(name, FIBF_EXECUTE) (0x4e9a), ENV: too */
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,
@@ -28,4 +28,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.1.4 Palette 45.1",
            "The 8 screen colours and the pens the system draws with, for 4-colour screens and for more colours (Palette.prefs), as AmigaOS 3.1.4's Palette editor.",
            "AmigaOS 3.1.4")
-AP_MODULE(mod, Palette_OS314, "0.3 (28.11.2026)")
+AP_MODULE(mod, Palette_OS314, "0.4 (27.12.2026)")

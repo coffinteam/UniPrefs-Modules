@@ -895,7 +895,7 @@ static void wbp39_exit(void)
 AP_CHUNK_MIN(wbp9_check, 24, 1)
 
 static const Module mod = {
-    .name = "WBPattern_OS39", .title = "WBPattern", .version = "0.9", .kind = MK_IFF,
+    .name = "WBPattern_OS39", .title = "WBPattern", .version = "0.10", .kind = MK_IFF,
     /* every file read is made what 45.1 writes back without its window (wbp39_normalise); PRHD version 0 only
      * (0xb3c-0xb5c); e cleared on the ENVARC: and Save As files (0xce4: SetProtection 2 when not ENV:) */
     .mflags = MF_VARCHUNKS | MF_AFTERLOAD | MF_EXT, .xflags = XF_F35_READER, .check_chunk = wbp9_check, .after_load = wbp39_normalise,
@@ -913,4 +913,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.9 WBPattern 45.1",
            "Backdrops of the Workbench window, the other windows and the screen: a picture with its quality (and layout for the Workbench) or a 16x16 pattern of up to 3 planes (wbpattern.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, WBPattern_OS39, "0.9 (28.11.2026)")
+AP_MODULE(mod, WBPattern_OS39, "0.10 (27.12.2026)")

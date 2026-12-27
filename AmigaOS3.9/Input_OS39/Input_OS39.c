@@ -7,7 +7,7 @@
 #include "input_os3x9.h"
 
 static const Module mod = {
-    .name = "Input_OS39", .title = "Input", .version = "0.9", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 3002, .cat_save = 3003, .txt_load = "Load Input Preferences", .txt_save = "Save Input Preferences", .file = "input.prefs",
+    .name = "Input_OS39", .title = "Input", .version = "0.10", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 3002, .cat_save = 3003, .txt_load = "Load Input Preferences", .txt_save = "Save Input Preferences", .file = "input.prefs",
     .editor = "SYS:Prefs/Input",
     .chunks = input_ch, .nchunks = SIZEOF(input_ch),
     .keys = input_keys, .nkeys = SIZEOF(input_keys),
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 Input 45.1",
         "Mouse speed and acceleration, double-click time, key repeat delay and rate, and the keymap (input.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, Input_OS39, "0.9 (28.11.2026)")
+AP_MODULE(mod, Input_OS39, "0.10 (27.12.2026)")

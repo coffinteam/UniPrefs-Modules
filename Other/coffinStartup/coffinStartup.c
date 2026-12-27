@@ -43,7 +43,7 @@ static Object *page_boot(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "coffinStartup", .title = "coffin Startup", .version = "0.9", .kind = MK_ENV,
+    .name = "coffinStartup", .title = "coffin Startup", .version = "0.10", .kind = MK_ENV,
     .keys = boot_keys, .nkeys = SIZEOF(boot_keys),
     .categories = "System",
     .page = PAGE(page_boot), .wintitle = "coffin Startup",
@@ -52,4 +52,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "-",
         "What the system does at boot (ENV: variables read by S:Startup-Sequence): network, start-up sound, daylight saving time, SwitchControl, AfA OS, Mobility, Executive, patches.")
-AP_MODULE(mod, coffinStartup, "0.9 (28.11.2026)")
+AP_MODULE(mod, coffinStartup, "0.10 (27.12.2026)")

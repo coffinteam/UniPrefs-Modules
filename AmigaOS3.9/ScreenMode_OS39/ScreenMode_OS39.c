@@ -711,7 +711,7 @@ static void sm_exit(void)
 #endif /* AP_NO_GUI */
 
 static const Module mod = {
-    .name = "ScreenMode_OS39", .title = "Screenmode", .version = "0.6", .kind = MK_IFF, .file = SM35_FILE,
+    .name = "ScreenMode_OS39", .title = "Screenmode", .version = "0.7", .kind = MK_IFF, .file = SM35_FILE,
     .editor = "SYS:Prefs/ScreenMode",
     /* the 3.9 shell (as 3.5's): ENVARC then ENV (stops at an ENVARC error, 0x3586), e cleared on ENVARC and Save As
      * only (0xcf6), PRHD version 0 only (0xb68), a short SCRM is an IFF error (0x3684) */
@@ -730,4 +730,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 ScreenMode 45.4",
         "The Workbench screen's display mode, size, depth and autoscroll (screenmode.prefs).",
            "AmigaOS 3.9")
-AP_MODULE(mod, ScreenMode_OS39, "0.6 (25.11.2026)")
+AP_MODULE(mod, ScreenMode_OS39, "0.7 (27.12.2026)")

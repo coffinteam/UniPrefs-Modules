@@ -1068,7 +1068,7 @@ static int p323_check(u32 id, const u8 *d, u32 n)
 }
 
 static const Module mod = {
-    .name = "Pointer_OS323", .title = "Pointer", .version = "0.3", .kind = MK_IFF,
+    .name = "Pointer_OS323", .title = "Pointer", .version = "0.4", .kind = MK_IFF,
     .file = "Pointer.prefs",                                                /* "ENV:Sys/Pointer.prefs" (0x996, 0x9e2) */
     .cat_load = 17005, .cat_save = 17006, .txt_load = "Load Pointer Preferences", .txt_save = "Save Pointer Preferences",
     .editor = "SYS:Prefs/Pointer",
@@ -1086,4 +1086,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Pointer 47.30",
            "The 40 mouse pointer types of AmigaOS 3.2: each one's image or the system's default, hot spot, one size and one set of colours (Pointer.prefs).",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Pointer_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, Pointer_OS323, "0.4 (27.12.2026)")

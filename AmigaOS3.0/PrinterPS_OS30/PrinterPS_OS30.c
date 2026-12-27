@@ -6,7 +6,7 @@
 #include "printerps_os3x.h"
 
 static const Module mod = {
-    .name = "PrinterPS_OS30", .title = "PostScript printer", .version = "0.3", .kind = MK_IFF,
+    .name = "PrinterPS_OS30", .title = "PostScript printer", .version = "0.4", .kind = MK_IFF,
     .mflags = MF_SIZE_ERROR | MF_PROTECT_ENV | MF_PRHD_ANY | MF_EXT, .xflags = XF_OS3X_READER,                 /* a PSPD chunk under 124 bytes: an IFF error (0x1338) */
     .cat_load = 16001, .cat_save = 16002,
     .txt_load = "Load PostScript Printer Preferences", .txt_save = "Save PostScript Printer Preferences",
@@ -21,4 +21,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.0 PrinterPS 39.25",
            "Settings of the PostScript printer driver: paper, margins, fonts and graphics (printerps.prefs), as the AmigaOS 3.0 editor (with its Transparent and Scaling Math gadgets).",
            "AmigaOS 3.0")
-AP_MODULE(mod, PrinterPS_OS30, "0.3 (28.11.2026)")
+AP_MODULE(mod, PrinterPS_OS30, "0.4 (27.12.2026)")

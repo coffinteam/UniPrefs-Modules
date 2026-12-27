@@ -687,7 +687,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "AHI", .title = "AHI", .version = "0.4", .kind = MK_ACTION, .editor = "SYS:Prefs/AHI",
+    .name = "AHI", .title = "AHI", .version = "0.5", .kind = MK_ACTION, .editor = "SYS:Prefs/AHI",
     .categories = AP_CATEGORY_SOUND,
     .page = PAGE(page), .wintitle = "AHI preferences", .after = AFTER(after), .exit = EXIT(ex),
     .write = WRITE(write_ahi),
@@ -696,4 +696,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "AHI preferences 4.5 (Martin Blom)",
         "AHI audio settings (ENV:Sys/ahi.prefs): the audio mode, frequency, channels, volume and gain of each unit, and the global options.")
-AP_MODULE(mod, AHI, "0.4 (25.11.2026)")
+AP_MODULE(mod, AHI, "0.5 (27.12.2026)")

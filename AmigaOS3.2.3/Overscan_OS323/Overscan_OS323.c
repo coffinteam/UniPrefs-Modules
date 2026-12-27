@@ -15,7 +15,7 @@
 #include "overscan_os3x.h"
 
 static const Module mod = {
-    .name = "Overscan_OS323", .title = "Overscan", .version = "0.3", .kind = MK_ACTION,
+    .name = "Overscan_OS323", .title = "Overscan", .version = "0.4", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Overscan", .file = "Overscan.prefs",   /* 323:0x960, 0x9ae */
     .categories = AP_CATEGORY_OS323,     /* an editor of AmigaOS 3.2.3: that category only */
     .page = PAGE(page), .wintitle = "Overscan Preferences", .after = AFTER(after), .exit = EXIT(ex),
@@ -29,4 +29,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Overscan 47.13",
            "Text and graphics overscan, view position and programmable sync of each monitor, as AmigaOS 3.2.3 sets them (Overscan.prefs).",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Overscan_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, Overscan_OS323, "0.4 (27.12.2026)")

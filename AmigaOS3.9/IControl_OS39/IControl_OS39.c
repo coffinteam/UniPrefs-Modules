@@ -126,7 +126,7 @@ static Object *page_icontrol(Page *p)
 #endif
 
 static const Module mod = {
-    .name = "IControl_OS39", .title = "IControl", .version = "0.7", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_AFTERLOAD | MF_EXT, .xflags = XF_F35_READER,
+    .name = "IControl_OS39", .title = "IControl", .version = "0.8", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_AFTERLOAD | MF_EXT, .xflags = XF_F35_READER,
     .after_load = ictl_after_load, .cat_load = 2001, .cat_save = 2002, .txt_load = "Load IControl Preferences", .txt_save = "Save IControl Preferences", .file = "icontrol.prefs",
     .editor = "SYS:Prefs/IControl",      /* "ENV:Sys/icontrol.prefs" h0+0x2138, "ENVARC:Sys/icontrol.prefs" h0+0x214f */
     .chunks = ictl_ch, .nchunks = SIZEOF(ictl_ch),
@@ -140,4 +140,4 @@ AP_INFO_OS("Renaud Schweingruber",
         "AmigaOS 3.9 IControl 45.2",
         "Intuition settings (icontrol.prefs): screen drag keys, menu snap, text gadget filter and other Intuition options.",
            "AmigaOS 3.9")
-AP_MODULE(mod, IControl_OS39, "0.7 (25.11.2026)")
+AP_MODULE(mod, IControl_OS39, "0.8 (27.12.2026)")

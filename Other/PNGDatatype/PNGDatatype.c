@@ -200,7 +200,7 @@ static void ex(void)
 #endif
 
 static const Module mod = {
-    .name = "PNGDatatype", .title = "akPNG", .version = "0.4", .kind = MK_ACTION,
+    .name = "PNGDatatype", .title = "akPNG", .version = "0.5", .kind = MK_ACTION,
     .editor = "SYS:Prefs/Datatypes/akPNGPrefs",
     .categories = AP_CATEGORY_DATATYPES,
     .page = PAGE(page), .wintitle = "akPNG Preferences", .exit = EXIT(ex),
@@ -210,4 +210,4 @@ static const Module mod = {
 AP_INFO("Renaud Schweingruber",
         "akPNGPrefs 45.95 (Andreas Kleinert)",
         "Settings of the akPNG picture datatype (ENV:Datatypes/akPNG.prefs), with per-program settings.")
-AP_MODULE(mod, PNGDatatype, "0.4 (25.11.2026)")
+AP_MODULE(mod, PNGDatatype, "0.5 (27.12.2026)")

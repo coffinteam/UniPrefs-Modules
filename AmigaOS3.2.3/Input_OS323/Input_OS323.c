@@ -9,7 +9,7 @@
 
 static const Module mod = {
     /* "ENV:Sys/Input.prefs", "ENVARC:Sys/Input.prefs" (0x95e, 0x9a8) */
-    .name = "Input_OS323", .title = "Input", .version = "0.3", .kind = MK_IFF, .file = "Input.prefs",
+    .name = "Input_OS323", .title = "Input", .version = "0.4", .kind = MK_IFF, .file = "Input.prefs",
     .cat_load = 3002, .cat_save = 3003, .txt_load = "Load Input Preferences", .txt_save = "Save Input Preferences",
     .editor = "SYS:Prefs/Input",
     /* INPT under 44 bytes: error 4 (0x1a66); PRHD read, its version not checked (0x334a); every file written
@@ -27,4 +27,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.2.3 Input 47.9",
            "Mouse speed and acceleration, double-click delay, key repeat delay and rate, and the keymap (Input.prefs), as AmigaOS 3.2.3's Input editor.",
            "AmigaOS 3.2.3")
-AP_MODULE(mod, Input_OS323, "0.3 (28.11.2026)")
+AP_MODULE(mod, Input_OS323, "0.4 (27.12.2026)")

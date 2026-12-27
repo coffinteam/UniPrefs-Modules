@@ -8,7 +8,7 @@
 #include "reaction_os3x9.h"
 
 static const Module mod = {
-    .name = "ReAction_OS35", .title = "ReAction", .version = "0.3", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 22001, .cat_save = 22002, .txt_load = "Load Reaction Preferences", .txt_save = "Save Reaction Preferences", .file = "reaction.prefs",
+    .name = "ReAction_OS35", .title = "ReAction", .version = "0.4", .kind = MK_IFF, .mflags = MF_SIZE_ERROR | MF_EXT, .xflags = XF_F35_READER, .cat_load = 22001, .cat_save = 22002, .txt_load = "Load Reaction Preferences", .txt_save = "Save Reaction Preferences", .file = "reaction.prefs",
     .editor = "SYS:Prefs/Reaction",
     .chunks = ch, .nchunks = SIZEOF(ch), .keys = keys, .nkeys = SIZEOF(keys), .init = init,
     .categories = AP_CATEGORY_OS35,      /* a base AmigaOS editor: that category only */
@@ -19,4 +19,4 @@ AP_INFO_OS("Renaud Schweingruber",
            "AmigaOS 3.5 Reaction 44.10",
            "Look of ReAction gadgets: refreshing, fonts, backdrop pattern and group labels (reaction.prefs).",
            "AmigaOS 3.5")
-AP_MODULE(mod, ReAction_OS35, "0.3 (25.11.2026)")
+AP_MODULE(mod, ReAction_OS35, "0.4 (27.12.2026)")
